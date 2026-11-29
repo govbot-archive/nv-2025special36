@@ -1,0 +1,91 @@
+{
+  "legislative_session": "2025Special36",
+  "identifier": "SB9",
+  "title": "Establishes provisions relating to public safety. (BDR\u00a01-17)",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "AN ACT relating to public safety; establishing provisions relating to the creation of corridors and the adjudication and reporting of certain offenses committed within such corridors; revising provisions relating to assault and battery; providing penalties; and providing other matters properly relating thereto."
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-nv-2025special36-sb9"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Read first time.\rPlaced on Secretary's desk.\rTaken from Secretary's desk.\rTo printer.",
+      "date": "2025-11-18T08:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:59:16Z"
+      }
+    },
+    {
+      "description": "From printer.\rPlaced on Secretary's desk.\r(No further action taken.)",
+      "date": "2025-11-19T08:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:59:16Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Senate Public Safety and Security",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Senate Public Safety and Security\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "As Introduced",
+      "links": [
+        {
+          "url": "https://www.leg.state.nv.us/Session/36th2025Special/Bills/SB/SB9.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/36th2025Special/Bill/13007/Overview",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "1-17"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:nv/government",
+    "name": "Nevada",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:nv"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:59:16Z",
+    "text_extraction_latest_update": "2026-07-22T00:40:01.707628Z"
+  }
+}
